@@ -14,6 +14,7 @@ export default function Videos() {
     { image: "/assets/J6_DRETS_26_27.jpg",  text: "Jornada 6\nBM GRANOLLERS B-FCB",  url: "http://next.nubeespesan.duckdns.org/s/39p2PBJzx88AmjW" },
     { image: "/assets/J7_DRETS_26_27.jpg",  text: "Jornada 7\nFCB-H. SANT CUGAT",  url: "http://next.nubeespesan.duckdns.org/s/9gg4R4WF8iPQxJq" },
     { image: "/assets/J8_DRETS_26_27.jpg",  text: "Jornada 8\nBM GRANOLLERS A-FCB",  url: "http://next.nubeespesan.duckdns.org/s/k5zj667ELppnR52" },
+    { image: "/assets/J9_DRETS_26_27.jpg",  text: "Jornada 9\nFCB-H. RIBES",  url: "https://next.nubeespesan.duckdns.org/s/crCg3jSK7wAqfzZ" },
     
 
   ];
