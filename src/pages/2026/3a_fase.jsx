@@ -7,7 +7,7 @@ export default function Videos() {
 
   const botones = [
     { image: "/assets/J1_2afase_26_27.jpg",  text: "Jornada 1\nCH RIBES-FCB",  url: "https://next.nubeespesan.duckdns.org/s/zHP8zDiEpf9sA32" },
-    //{ image: "/assets/Jornada_2.jpg",  text: "Jornada 2\nST. CUGAT-FCB",      url: "https://next.nubeespesan.duckdns.org/s/JwKw5iMCQraRikd" },
+    { image: "/assets/J2_2afase_26_27.jpg",  text: "Jornada 2\nFCB-LA ROCA",      url: "https://next.nubeespesan.duckdns.org/s/iGn5t492EyHXcKi" },
     //{ image: "/assets/Jornada_3.jpg",  text: "Jornada 3\nFCB-SANT QUIRZE",    url: "https://next.nubeespesan.duckdns.org/s/8qnMADozoBL4SN6" },
     //{ image: "/assets/Jornada_4.jpg",  text: "Jornada 4\nVIROLAI-FCB",        url: "https://next.nubeespesan.duckdns.org/s/ND5PwTLF2HLMXrH" },
     //{ image: "/assets/Jornada_5.jpg",  text: "Jornada 5\nFCB-CREU ALTA",      url: "https://next.nubeespesan.duckdns.org/s/9bxpRrDeLgomjrm" },
